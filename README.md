@@ -16,6 +16,11 @@ A collection of custom **iOS (Scriptable)** widgets featuring visual styles, mul
 * Local `FileManager` persistence for settings and cached data
 
 ## Access & Downloads
-Full ready-to-use packs and updates are not released for free here — grab the files on **Ko-fi**:
+Full ready-to-use packs and updates are not released for free here — grab the files on **Ko-fi**
 
 👉 [Ko-fi Link](https://ko-fi.com/matviykonoval)
+
+## Preview
+| Aero | Glass | Cyberpunk | Y2K |
+| :---: | :---: | :---: | :---: |
+| <img src="IMG_2355.jpeg" width="180" /> | <img src="IMG_2356.jpeg" width="180" /> | <img src="IMG_2357.jpeg" width="180" /> | <img src="IMG_2358.jpeg" width="180" /> |
