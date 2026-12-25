@@ -21,6 +21,7 @@ Full ready-to-use packs and updates are not released for free here — grab the 
 👉 [Ko-fi Link](https://ko-fi.com/matviykonoval)
 
 ## Preview
-| Aero | Glass | Cyberpunk | Y2K |
-| :---: | :---: | :---: | :---: |
-| <img src="IMG_2355.jpeg" width="180" /> | <img src="IMG_2356.jpeg" width="180" /> | <img src="IMG_2357.jpeg" width="180" /> | <img src="IMG_2358.jpeg" width="180" /> |
+![Aero](IMG_2355.jpeg)
+![Glass](IMG_2356.jpeg)
+![Cyberpunk](IMG_2357.jpeg)
+![Y2K](IMG_2358.jpeg)
